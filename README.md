@@ -22,6 +22,10 @@ The Chinese University of Hong Kong, Shenzhen
 - **Terrestrial and marine coverage:** DisasterSAGE-Bench contains 75,843 tasks across 13 disaster types, 42 events, and five reasoning levels.
 - **Image-conditioned inference:** single images and ordered pre/post-disaster pairs, without masks, reference traces, or external code execution at inference time.
 
+[![Five DisasterSAGE-Bench reasoning examples and a map of 42 disaster events](assets/e2a_samples.png)](assets/e2a_samples.png)
+
+*Figure 3. Representative E2A samples from mask-complete evidence to categorical, binary, and quantitative targets across five levels.*
+
 ## Release Plan
 
 - [x] Inference and evaluation code.
