@@ -1,0 +1,9 @@
+[
+  {
+    "id": "example_001",
+    "images": ["path/to/pre_disaster.png", "path/to/post_disaster.png"],
+    "image_labels": ["pre-disaster image", "post-disaster image"],
+    "question": "From the post-disaster image, are any roads visibly blocked? Return Yes or No.",
+    "answer_type": "yes_no"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "model_id": "Ireliya/DisasterSAGE-7B",
+  "previous_model_id": "Ireliya/Disaster-Codex",
+  "original_revision": "26835eda054263fc2a19c1c9c99229208b8f2f01",
+  "release_revision": "94e15fb1720117b4ebd42ef457425d41a49a1a72",
+  "verified_on": "2026-12-07",
+  "verification": "Hub blob ids, LFS SHA-256 hashes and sizes match for all 17 non-README files between original and release revisions. Only README.md changed; model rename and visibility do not modify checkpoint files.",
+  "source": "https://huggingface.co/api/models/Ireliya/DisasterSAGE-7B?blobs=true",
+  "weights": [
+    {
+      "filename": "pytorch_model-00001-of-00004.bin",
+      "size": 4976576754,
+      "sha256": "7aa669fd5a6d6738ea45d8368412f67bf4e9d2d9525d5e53dd6b9f77fa4c1bb5"
+    },
+    {
+      "filename": "pytorch_model-00002-of-00004.bin",
+      "size": 4990600848,
+      "sha256": "c38b7f7daa9c77766e29971cb215a0606d77af5595d0a300d1d0b862823d8171"
+    },
+    {
+      "filename": "pytorch_model-00003-of-00004.bin",
+      "size": 4979817487,
+      "sha256": "930b76e8b8ecfe5b976227a935040babf61f2ad6ad830ef7feaae22b3a890255"
+    },
+    {
+      "filename": "pytorch_model-00004-of-00004.bin",
+      "size": 1637585871,
+      "sha256": "6bda0d8d730b452fe516f9e1e37d9728b67f3df61c37d7bc8cd8d0471c181a72"
+    }
+  ]
+}

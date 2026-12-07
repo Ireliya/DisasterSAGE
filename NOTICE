@@ -1,0 +1,13 @@
+DisasterSAGE inference release
+Copyright 2026 DisasterSAGE authors
+
+This release contains inference and prediction-scoring utilities for
+DisasterSAGE-7B. The public repository layout was inspired by DisasterM3;
+the DisasterM3 training and benchmark-generation implementation is not
+bundled in this release.
+
+Model weights are hosted separately by Ireliya on Hugging Face. Underlying
+Qwen-family models and third-party dependencies retain their original
+licenses and notices. No dataset imagery or masks are distributed as
+benchmark inputs in this code release. Illustrative research figures do
+not relicense their underlying source imagery or third-party marks.
