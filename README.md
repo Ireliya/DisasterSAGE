@@ -2,10 +2,10 @@
 
 ## Evidence-to-Action Learning for Disaster Response from Remote Sensing
 
-**Yuhang Yan<sup>*</sup>, Xuning Tan<sup>*</sup>, Junsheng Yao, Bokang Yang, Qingyu Li<sup>&dagger;</sup>**<br>
+**Yuhang Yan<sup>&#42;</sup>, Xuning Tan<sup>&#42;</sup>, Junsheng Yao, Bokang Yang, Qingyu Li<sup>&dagger;</sup>**<br>
 The Chinese University of Hong Kong, Shenzhen
 
-**<sup>*</sup> Equal Contributions &nbsp; <sup>&dagger;</sup> Corresponding Author**
+**<sup>&#42;</sup> Equal Contributions &nbsp; <sup>&dagger;</sup> Corresponding Author**
 
 [Model Weights](https://huggingface.co/Ireliya/DisasterSAGE-7B) |
 [Quick Start](#quick-start) |
