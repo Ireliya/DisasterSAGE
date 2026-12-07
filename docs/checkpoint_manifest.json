@@ -1,6 +1,5 @@
 {
   "model_id": "Ireliya/DisasterSAGE-7B",
-  "previous_model_id": "Ireliya/Disaster-Codex",
   "original_revision": "26835eda054263fc2a19c1c9c99229208b8f2f01",
   "release_revision": "94e15fb1720117b4ebd42ef457425d41a49a1a72",
   "verified_on": "2026-12-07",

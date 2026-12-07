@@ -1,15 +1,16 @@
-# DisasterSAGE
+# [AAAI-AISI 2027] DisasterSAGE
 
 ## Evidence-to-Action Learning for Disaster Response from Remote Sensing
 
-**Yuhang Yan, Xuning Tan, Junsheng Yao, Bokang Yang, Qingyu Li**<br>
+**Yuhang Yan<sup>*</sup>, Xuning Tan<sup>*</sup>, Junsheng Yao, Bokang Yang, Qingyu Li<sup>&dagger;</sup>**<br>
 The Chinese University of Hong Kong, Shenzhen
+
+**<sup>*</sup> Equal Contributions &nbsp; <sup>&dagger;</sup> Corresponding Author**
 
 [Model Weights](https://huggingface.co/Ireliya/DisasterSAGE-7B) |
 [Quick Start](#quick-start) |
 [Benchmark Inference](#benchmark-inference) |
-[Evaluation](docs/evaluation.md) |
-[Citation](#citation)
+[Evaluation](docs/evaluation.md)
 
 **DisasterSAGE** connects visual disaster evidence to rule-constrained answers through Evidence-to-Action (E2A) learning. **DisasterSAGE-7B** combines a vision-code initialization with E2A supervised fine-tuning, Grounding RL, and Action RL.
 
@@ -21,11 +22,17 @@ The Chinese University of Hong Kong, Shenzhen
 - **Terrestrial and marine coverage:** DisasterSAGE-Bench contains 75,843 tasks across 13 disaster types, 42 events, and five reasoning levels.
 - **Image-conditioned inference:** single images and ordered pre/post-disaster pairs, without masks, reference traces, or external code execution at inference time.
 
-**Release scope:** this repository contains inference and prediction-scoring code only. Agent generation, executable templates, SFT/RL training, raw datasets, and intermediate checkpoints are not included in this release.
+## Release Plan
+
+- [x] Inference and evaluation code.
+- [x] **DisasterSAGE-7B** model weights.
+- [ ] **Full training code: Coming Soon.** Model initialization, E2A SFT, Grounding RL, and Action RL.
+- [ ] **DisasterSAGE-Bench dataset: Coming Soon.**
 
 ## News
 
-- **2026-12-07:** inference release and final **DisasterSAGE-7B** checkpoint. The model repository was renamed from `Ireliya/Disaster-Codex`; checkpoint contents are unchanged.
+- **Accepted to AAAI-AISI 2027.**
+- **2026-12-07:** inference code and the final **DisasterSAGE-7B** checkpoint released.
 
 ## Model
 
@@ -33,7 +40,7 @@ The Chinese University of Hong Kong, Shenzhen
 | --- | --- | --- | --- |
 | **DisasterSAGE-7B** | Final Action RL, following E2A SFT and Grounding RL | Qwen2.5-VL-compatible | [Hugging Face](https://huggingface.co/Ireliya/DisasterSAGE-7B) |
 
-The release pins Hugging Face revision `94e15fb1720117b4ebd42ef457425d41a49a1a72`. The four original PyTorch `.bin` shards are approximately 16.6 GB in total. Their SHA-256 hashes, and the rename verification, are recorded in [the checkpoint manifest](docs/checkpoint_manifest.json). This is the complete final model, not a LoRA adapter or raw merged initialization.
+The release pins Hugging Face revision `94e15fb1720117b4ebd42ef457425d41a49a1a72`. The four PyTorch `.bin` shards are approximately 16.6 GB in total. Their SHA-256 hashes and integrity verification are recorded in [the checkpoint manifest](docs/checkpoint_manifest.json). This is the complete final model, not a LoRA adapter or raw merged initialization.
 
 ## Environment
 
@@ -102,7 +109,7 @@ For GPU memory errors, use a larger GPU, make multiple GPUs visible with `--devi
 
 ## Benchmark Inference
 
-Dataset files and imagery are **not distributed in this code release**. Use an authorized local copy of DisasterSAGE-Bench, or prepare your own JSON/JSONL in the [documented format](docs/input_format.md). The provided [input example](examples/input.example.json) contains placeholder paths, not real images or ground-truth answers.
+**DisasterSAGE-Bench dataset: Coming Soon.** Until the dataset release, use an authorized local copy of DisasterSAGE-Bench, or prepare your own JSON/JSONL in the [documented format](docs/input_format.md). The provided [input example](examples/input.example.json) contains placeholder paths, not real images or ground-truth answers.
 
 For a benchmark copy containing `dataset/disaster_test.json` and image folders under `dataset/`:
 
@@ -158,7 +165,7 @@ For shards, pass all JSONL paths after `--predictions`. The evaluator checks com
 
 ![DisasterSAGE dataset construction](assets/dataset_construction.png)
 
-The figures describe the full research framework. Their presence does not imply that agent, training, or dataset-construction code is included in this inference release.
+The figures describe the full research framework. **Full training code and the DisasterSAGE-Bench dataset are coming soon.**
 
 ## Repository Structure
 
@@ -180,23 +187,12 @@ Run the lightweight tests without a GPU or model download:
 python -m unittest discover -s tests -v
 ```
 
-## Citation
-
-```bibtex
-@misc{yan2026disastersage,
-  title={DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing},
-  author={Yan, Yuhang and Tan, Xuning and Yao, Junsheng and Yang, Bokang and Li, Qingyu},
-  year={2026},
-  howpublished={\url{https://github.com/Ireliya/DisasterSAGE}}
-}
-```
-
 ## Acknowledgments
 
 We thank the developers of [Qwen2.5-VL](https://github.com/QwenLM/Qwen2.5-VL), Qwen2.5, Qwen2.5-Coder, Transformers, LLaMA-Factory, and EasyR1/veRL. DisasterSAGE-Bench builds on [DisasterM3](https://github.com/Junjue-Wang/DisasterM3) and [MADOS](https://github.com/gkakogeorgiou/mados). The organization of this inference release is inspired by DisasterM3's public repository.
 
 ## License and Responsible Use
 
-Inference code is released under [Apache-2.0](LICENSE). Model weights retain the license stated in their [model card](https://huggingface.co/Ireliya/DisasterSAGE-7B); renaming does not change their contents or upstream obligations. Dataset imagery and third-party materials remain subject to their original terms and are not relicensed by this repository.
+Inference code is released under [Apache-2.0](LICENSE). Model weights retain the license stated in their [model card](https://huggingface.co/Ireliya/DisasterSAGE-7B). Dataset imagery and third-party materials remain subject to their original terms and are not relicensed by this repository.
 
 **Research use, not operational advice.** Predictions may contain visual, numerical, and reasoning errors. Do not treat template-based outputs as field-ready emergency recommendations or use this model as the sole basis for disaster-response decisions. Appropriate experts and responsible agencies must independently verify any proposed real-world use.
