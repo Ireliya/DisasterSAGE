@@ -2,6 +2,8 @@
 
 ## Evidence-to-Action Learning for Disaster Response from Remote Sensing
 
+[![arXiv paper 2612.10599](https://img.shields.io/badge/arXiv-2612.10599-b31b1b.svg)](https://arxiv.org/pdf/2612.10599)
+
 **Yuhang Yan<sup>&#42;</sup>, Xuning Tan<sup>&#42;</sup>, Junsheng Yao, Bokang Yang, Qingyu Li<sup>&dagger;</sup>**<br>
 The Chinese University of Hong Kong, Shenzhen
 
